@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-04-05",
+  "generated_at": "2026-04-18",
   "categories": [
     {
       "id": "scienza",
@@ -8,42 +8,24 @@
       "color": "#4A90E2",
       "items": [
         {
-          "id": "curiosita_001",
-          "title": "Perché il cielo è blu solo di giorno?",
-          "icon": "🔬",
-          "readTimeMinutes": 2,
-          "subtitle": "La diffusione di Rayleigh spiegata in parole povere.",
-          "content": "Il cielo è blu a causa di un fenomeno chiamato diffusione di Rayleigh. Quando la luce solare entra...",
-          "isNew": true,
-          "isHero": true,
-          "colorValue": 4279854741,
-          "bgColorValue": 4278201388,
-          "searchKeys": ["cielo", "colore", "scienza", "luce"],
-          "tags": ["fisica", "atmosfera"],
-          "difficulty": "easy",
-          "lang": "it",
-          "question": "Perché il cielo appare blu durante il giorno?",
-          "answer": "Per la diffusione di Rayleigh, che disperde maggiormente la luce blu."
-        },
-        {
           "id": "sc1",
-          "title": "L'acqua può bollire e congelare allo stesso tempo",
-          "content": "In condizioni di pressione estremamente basse, l'acqua può raggiungere il cosiddetto 'punto triplo', in cui coesistono simultaneamente i tre stati: solido, liquido e gas.",
-          "tags": ["fisica", "chimica", "fenomeni"],
+          "title": "L'acqua al punto triplo",
+          "icon": "🧪",
+          "readTimeMinutes": 2,
+          "body": "In condizioni di pressione estremamente basse, l'acqua può raggiungere il cosiddetto 'punto triplo', in cui coesistono simultaneamente ghiaccio, acqua liquida e vapore.",
           "difficulty": "medium",
-          "source": "NIST",
-          "lang": "it",
+          "searchKeys": ["acqua", "fisica", "scienza"],
           "question": "In quali condizioni l'acqua può bollire e congelare contemporaneamente?",
           "answer": "Al punto triplo, quando pressione e temperatura sono perfettamente bilanciate."
         },
         {
           "id": "sc2",
-          "title": "Il DNA umano è lungo 2 metri",
-          "content": "Se srotolato completamente, il DNA contenuto in una singola cellula umana misura circa 2 metri, compattati in un nucleo di pochi micrometri.",
-          "tags": ["biologia", "genetica"],
+          "title": "La lunghezza del DNA",
+          "icon": "🧬",
+          "readTimeMinutes": 1,
+          "body": "Se srotolato completamente, il DNA contenuto in una singola cellula umana misura circa 2 metri, compattati in un nucleo invisibile a occhio nudo.",
           "difficulty": "easy",
-          "source": "NIH",
-          "lang": "it",
+          "searchKeys": ["dna", "biologia", "corpo umano"],
           "question": "Quanto è lungo il DNA umano se completamente srotolato?",
           "answer": "Circa 2 metri."
         }
@@ -55,62 +37,26 @@
       "color": "#D0021B",
       "items": [
         {
-          "id": "curiosita_002",
-          "title": "Le piramidi erano bianche e brillanti",
-          "icon": "🏛️",
-          "readTimeMinutes": 3,
-          "subtitle": null,
-          "content": "Originalmente le piramidi di Giza erano ricoperte di pietra calcarea bianca e riflettevano la luce del sole...",
-          "isNew": false,
-          "isHero": false,
-          "colorValue": 4291060269,
-          "bgColorValue": 4285276686,
-          "searchKeys": ["egitto", "piramidi", "storia antico"],
-          "tags": ["antico egitto", "architettura"],
-          "difficulty": "easy",
-          "lang": "it",
-          "question": "Di che colore erano originariamente le piramidi di Giza?",
-          "answer": "Erano bianche e riflettevano la luce grazie al rivestimento in calcare."
-        },
-        {
           "id": "st1",
-          "title": "Cleopatra non era egiziana",
-          "content": "Cleopatra VII apparteneva alla dinastia tolemaica, di origine greco‑macedone, discendente dei generali di Alessandro Magno.",
-          "tags": ["antico egitto", "personaggi"],
+          "title": "Le Piramidi Brillanti",
+          "icon": "📐",
+          "readTimeMinutes": 3,
+          "body": "Originariamente le piramidi di Giza erano ricoperte di pietra calcarea bianca levigata che rifletteva la luce del sole come uno specchio.",
           "difficulty": "easy",
-          "source": "Enciclopedia Britannica",
-          "lang": "it",
-          "question": "Di quale origine era Cleopatra VII?",
-          "answer": "Era di origine greco‑macedone, appartenente alla dinastia tolemaica."
+          "searchKeys": ["egitto", "piramidi", "storia"],
+          "question": "Di che colore erano originariamente le piramidi di Giza?",
+          "answer": "Erano bianche e brillanti grazie al rivestimento in calcare."
         },
         {
           "id": "st2",
-          "title": "La Grande Muraglia non è visibile dallo spazio",
-          "content": "Contrariamente al mito popolare, la Grande Muraglia Cinese non è visibile a occhio nudo dallo spazio, a causa della sua larghezza ridotta e del colore simile al terreno circostante.",
-          "tags": ["cultura", "miti"],
-          "difficulty": "easy",
-          "source": "NASA",
-          "lang": "it",
-          "question": "La Grande Muraglia Cinese è visibile dallo spazio?",
-          "answer": "No, non è visibile a occhio nudo dallo spazio."
-        }
-      ]
-    },
-    {
-      "id": "psicologia",
-      "name": "Psicologia",
-      "color": "#7B1FA2",
-      "items": [
-        {
-          "id": "ps1",
-          "title": "L'effetto Zeigarnik",
-          "content": "Le persone ricordano meglio i compiti incompleti rispetto a quelli completati. È un meccanismo cognitivo che mantiene attiva la motivazione.",
-          "tags": ["cognizione", "motivazione"],
+          "title": "Cleopatra e le sue origini",
+          "icon": "👑",
+          "readTimeMinutes": 2,
+          "body": "Cleopatra VII non era tecnicamente egiziana. Apparteneva alla dinastia tolemaica, di origine greco-macedone.",
           "difficulty": "medium",
-          "source": "Bluma Zeigarnik",
-          "lang": "it",
-          "question": "Che cosa afferma l'effetto Zeigarnik?",
-          "answer": "Che ricordiamo meglio i compiti incompleti rispetto a quelli completati."
+          "searchKeys": ["egitto", "cleopatra", "storia"],
+          "question": "Di quale origine era Cleopatra VII?",
+          "answer": "Era di origine greco-macedone."
         }
       ]
     }
